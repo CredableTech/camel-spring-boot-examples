@@ -20,7 +20,7 @@
     <properties>
         <maven.compiler.source>11</maven.compiler.source>
         <maven.compiler.target>11</maven.compiler.target>
-        <msal4j-version>1.13.2</msal4j-version>
+        <msal4j-version>1.23.1</msal4j-version>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
     </properties>
 
